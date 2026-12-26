@@ -131,7 +131,8 @@ l1: Let me go
 
 ## Pre-Chorus
  
-And I've been waiting for the sunset
+l1: And I've been waiting for the sunset
+
 c1:              Em
 l1: Waiting on a sorry (Let me go)
 l2: But you're never sorry, are you? (I'll let you go if)
