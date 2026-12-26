@@ -3,142 +3,167 @@
 
 # Unethical - Faouzia
 
-[Intro]
-G  Em  Bm  A
- 
-[Verse 1]
-G
-Vertigo in your arms
-               Em
-One second you hate me then it's false alarm
-                     Bm
-That’s just what you always do, every time
-                A
-Watch me when I break and say it's paradise
-G
-Set my body aflame
-               Em
-Lock me up and close the door when it rains
-              Bm
-Maybe it's my fault, I put you up so high
-                 Asus4          A             Asus4 A
-Darling, I think you could make the devil cry
- 
-[Pre-Chorus]
-    G
-And I’ve been waiting for the sunset
-             Em
-Waiting on a sorry
- 
-But you're never sorry, are you?
-Bm
-  No, you don't even care
-                      A
-How can you stand and watch?
- 
-While I'm
- 
-[Chorus]
-G                                          Em
- Breakin' all my bones, tryin' to hold you close
- 
-Cut my heart right out my body
-Bm                                     A
-  Tearing off my skin, just to let you in
-                     G
-Isn't it a bit unethical?
- 
-Got mе on my knees
-             Em
-Have you any mercy evеry time you hurt me, baby?
-Bm                               A
-  Tell me, have I not given you enough?
-                             G  N.C.
-If you ever loved me, let me go
- 
-[Verse 2]
-G
-I don't know what it is
-                Em
-Got me wrapped around your cold fingertips
-              Bm
-Maybe it’s my fault I can’t walk away
-             A
-Maybe I just thought you'd feel a little shame
- 
-[Pre-Chorus]
-    G
-Oh, I’ve been waiting for the sunset
-             Em
-Waiting on a sorry
- 
-But you're never sorry, are you?
-Bm
-  No, you don't even care
-                      A
-How can you stand and watch?
- 
-While I'm
- 
-[Chorus]
-G                                          Em
- Breakin' all my bones, tryin' to hold you close
- 
-Cut my heart right out my body
-Bm                                     A
-  Tearing off my skin, just to let you in
-                     G
-Isn't it a bit unethical?
- 
-Got mе on my knees
-             Em
-Have you any mercy evеry time you hurt me, baby?
-Bm                               A
-  Tell me, have I not given you enough?
-                             G
-If you ever loved me, let me go
- 
-[Bridge]
-       Em
-Let me go
-             Bm
-I'll let you go if
-           F#m
-You let me go
-A      G
-Let me go
- 
-[Pre-Chorus]
+## Intro
+c1: G  Em  Bm  A
+
+## Verse 1
+c1: G
+l1: Vertigo in your arms
+
+c1:                Em
+l1: One second you hate me then it's false alarm
+
+c1:                      Bm
+l1: That’s just what you always do, every time
+
+c1:                 A
+l1: Watch me when I break and say it's paradise
+
+c1: G
+l1: Set my body aflame
+
+c1:                Em
+l1: Lock me up and close the door when it rains
+
+c1:               Bm
+l1: Maybe it's my fault, I put you up so high
+
+c1:                  Asus4          A             Asus4 A
+l1: Darling, I think you could make the devil cry
+
+## Pre-Chorus
+c1:     G
+l1: And I’ve been waiting for the sunset
+
+c1:              Em
+l1: Waiting on a sorry
+l2: But you're never sorry, are you?
+
+c1: Bm
+l1:   No, you don't even care
+
+c1:                       A
+l1: How can you stand and watch?
+l2: While I'm
+
+## Chorus
+c1: G                                          Em
+l1:  Breakin' all my bones, tryin' to hold you close
+l2: Cut my heart right out my body
+
+c1: Bm                                     A
+l1:   Tearing off my skin, just to let you in
+
+c1:                      G
+l1: Isn't it a bit unethical?
+l2: Got mе on my knees
+
+c1:              Em
+l1: Have you any mercy evеry time you hurt me, baby?
+
+c1: Bm                               A
+l1:   Tell me, have I not given you enough?
+
+c1:                              G  N.C.
+l1: If you ever loved me, let me go
+
+## Verse 2
+c1: G
+l1: I don't know what it is
+
+c1:                 Em
+l1: Got me wrapped around your cold fingertips
+
+c1:               Bm
+l1: Maybe it’s my fault I can’t walk away
+
+c1:              A
+l1: Maybe I just thought you'd feel a little shame
+
+## Pre-Chorus
+c1:     G
+l1: Oh, I’ve been waiting for the sunset
+
+c1:              Em
+l1: Waiting on a sorry
+l2: But you're never sorry, are you?
+
+c1: Bm
+l1:   No, you don't even care
+
+c1:                       A
+l1: How can you stand and watch?
+l2: While I'm
+
+## Chorus
+c1: G                                          Em
+l1:  Breakin' all my bones, tryin' to hold you close
+l2: Cut my heart right out my body
+
+c1: Bm                                     A
+l1:   Tearing off my skin, just to let you in
+
+c1:                      G
+l1: Isn't it a bit unethical?
+l2: Got mе on my knees
+
+c1:              Em
+l1: Have you any mercy evеry time you hurt me, baby?
+
+c1: Bm                               A
+l1:   Tell me, have I not given you enough?
+
+c1:                              G
+l1: If you ever loved me, let me go
+
+## Bridge
+c1:        Em
+l1: Let me go
+
+c1:              Bm
+l1: I'll let you go if
+
+c1:            F#m
+l1: You let me go
+
+c1: A      G
+l1: Let me go
+
+## Pre-Chorus
  
 And I've been waiting for the sunset
-             Em
-Waiting on a sorry (Let me go)
- 
-But you're never sorry, are you? (I'll let you go if)
-Bm
-  No, you don't even care (You let me go)
-                      F#m
-How can you stand and watch?
-A     G
-While I'm
- 
-[Chorus]
-                                          Em
-Breakin' all my bones, tryin' to hold you close
- 
-Cut my heart right out my body
-Bm                                     F#m
-  Tearing off my skin, just to let you in
-                 A   G
-Isn't it a bit unethical?
- 
-Got me on my knees
-             Em
-Have you any mercy every time you hurt me, baby?
-Bm                               F#m
-  Tell me, have I not given you enough?
-                      A*     G
-If you ever loved me, let me go
- 
-[Outro]
+c1:              Em
+l1: Waiting on a sorry (Let me go)
+l2: But you're never sorry, are you? (I'll let you go if)
+
+c1: Bm
+l1:   No, you don't even care (You let me go)
+
+c1:                       F#m
+l1: How can you stand and watch?
+
+c1: A     G
+l1: While I'm
+
+## Chorus
+c1:                                           Em
+l1: Breakin' all my bones, tryin' to hold you close
+l2: Cut my heart right out my body
+
+c1: Bm                                     F#m
+l1:   Tearing off my skin, just to let you in
+
+c1:                  A   G
+l1: Isn't it a bit unethical?
+l2: Got me on my knees
+
+c1:              Em
+l1: Have you any mercy every time you hurt me, baby?
+
+c1: Bm                               F#m
+l1:   Tell me, have I not given you enough?
+l2:                       A*     G
+l3: If you ever loved me, let me go
+
+## Outro
 (G)  Em  Bm*
