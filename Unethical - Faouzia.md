@@ -166,4 +166,4 @@ l2:                       A*     G
 l3: If you ever loved me, let me go
 
 ## Outro
-(G)  Em  Bm*
+c1: G  Em  Bm
