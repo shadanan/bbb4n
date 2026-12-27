@@ -11,6 +11,7 @@ const FOLDER = join(import.meta.dirname, "..");
 const BRANCH = await git("branch", "--show-current");
 const { PORT = "8090" } = process.env;
 const LONGEST_REQUEST = 10_000;
+const LONGEST_LOGGED = 200;
 
 /** Songs added since the server started, in order. */
 const songs = new Set<string>();
@@ -24,9 +25,13 @@ createServer(async (request, response) => {
       .writeHead(status, { "Content-Type": "text/html; charset=utf-8" })
       .end(page(problem));
 
+  // Scanners try many addresses on any public server.
+  if (request.url !== "/") return response.writeHead(404).end();
   if (request.method !== "POST") return respond(200);
+  let link = "";
   try {
-    const { name, markdown } = await importSong(await readLink(request));
+    link = await readLink(request);
+    const { name, markdown } = await importSong(link);
     const saved = saving.then(() => save(name, markdown));
     saving = saved.catch(() => {});
     await saved;
@@ -34,8 +39,12 @@ createServer(async (request, response) => {
     console.log(`Added ${name}`);
     response.writeHead(303, { Location: "/" }).end();
   } catch (error) {
-    console.error(error);
-    respond(400, (error as Error).message);
+    const { message, cause = "" } = error as Error;
+    const sender = request.headers["x-forwarded-for"];
+    // As JSON, so it stays on one line and can't control the terminal.
+    const sent = JSON.stringify(link.slice(0, LONGEST_LOGGED));
+    console.error(`Couldn't add ${sent} from ${sender}: ${message}`, cause);
+    respond(400, message);
   }
 }).listen(Number(PORT), "127.0.0.1", () =>
   console.log(`http://localhost:${PORT}`),
