@@ -1,4 +1,0 @@
-[submodule "karaoke/music-markdown"]
-	path = karaoke/music-markdown
-	url = https://github.com/kosolabs/music-markdown.git
-	branch = main
