@@ -5,7 +5,7 @@ youTubeId: 0C6g7JfYztE
 # Bright Whites - Kishi Bashi
 
 ## Intro (Japanese)
-c1: G                       D
+c1: G                       E
 l1:   keya keya sorya douse ne,
 
 c1:                       C
